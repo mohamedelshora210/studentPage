@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+    <title>الملف الشخصي - نظام الأندية الطلابية</title>
+</head>
+<body>
+          <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+      <div class="container">
+        <a class="navbar-brand logo fw-bold" href="index.html">نظام الأندية الطلابية</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="index.html">الأندية الطلابية</a>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="activites.html">الأنشطة الطلابية</a>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="memberShip.html">سجل العضويات</a>
+            </li>
+          </ul>
+          <div class="button">
+            <a href="profile.html" data-bs-toggle="tooltip" data-bs-placement="bottom" title="الملف الشخصي"><i class="fas fa-user ms-3"></i></a>
+            <a  data-bs-toggle="tooltip" data-bs-placement="bottom" title="تسجيل الخروج"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section id="profileImage" class="py-5 mt-5">
+        <div class="container h-100">
+            <div class="row h-100">
+                <div class="col-lg-12">
+                    <div class="profile h-100 rounded-3 d-flex flex-column align-items-center justify-content-center">
+                    <label class="profile-container mb-2"> 
+                         <input type="file" accept="image/*" name="imageProfile">
+                         <img id="profilePreview" alt="">
+                         <span class="plus-icon">+</span>
+                    </label>
+                    <h2>انهار عبدالله</h2>
+                </div><!--profileImage-->
+                </div>
+            </div>
+        </div>
+    </section><!--profile-->
+
+    <section id="profileContent" class="pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="content p-3 rounded-3">
+                        <div class="information d-flex align-items-center justify-content-between">
+                            <h3 class="mb-4 pt-3">المعلومات الشخصية</h3>
+                            <i class="fa-solid fa-pen-to-square fa-xl"  data-bs-toggle="modal" data-bs-target="#createModel"></i>
+                        </div>
+                        <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>رقم الطالب :</h5>
+                            <span class="h6">202012345</span>
+                        </div>
+                        <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>البريد الإلكتروني :</h5>
+                            <span class="h6">example@example.com</span>
+                        </div>
+                        <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>رقم الجوال :</h5>
+                            <span class="h6"> 050000000</span>
+                        </div>
+                        <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>التخصص :</h5>
+                            <span class="h6">علوم الحاسب</span>
+                        </div>
+                        <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>المعدل :</h5>
+                            <span class="h6">3.75</span>
+                        </div>
+                        <div class="inputInfo">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h5>الدورات التدريبية <i class="fas fa-link"></i></h5>
+                                <button class="add-btn" id="addBtn">+</button>
+                            </div>
+                            <h6 class="mb-3">- Python Programming - Coursera (2023)</h6>
+                            <h6 class="mb-3">- Web Development Bootcamp - Udemy (2023)</h6>
+                            <h6 class="mb-3">- Machine Learning Basics - edX (2024)</h6>
+                            <div class="inputs-container w-100" id="inputsContainer"></div>
+                            <div class="result-container" id="resultContainer"></div>
+                        </div><!--inputInfo-->
+
+                         <div class="inputInfo">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h5>الخبرات العملية <i class="fa-solid fa-suitcase"></i></h5>
+                                <button class="add-btn" id="addBtnInfo">+</button>
+                            </div>
+                            <h6 class="mb-3">- مشارك في هاكاثون الجامعة</h6>
+                            <h6 class="mb-3">- متدرب في شركة تقنية</h6>
+                            <h6 class="mb-3">- مطور تطبيقات مستقل</h6>
+                            <div class="inputs-container w-100" id="inputsInfo"></div>
+                            <div class="result-container" id="resultInfo"></div>
+                        </div><!--inputInfo-->
+                        
+                         <div class="inputInfo border-0">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h5>الاهتمامات <i class="fa-solid fa-heart"></i></h5>
+                                <button class="add-btn" id="addBtnInformation">+</button>
+                            </div>
+                            <h6 class="mb-3">- البرمجة</h6>
+                            <h6 class="mb-3">- الذكاء الاصطناعي</h6>
+                            <h6 class="mb-3">- تطوير التطبيقات </h6>
+                            <div class="inputs-container w-100" id="inputsInformation"></div>
+                            <div class="result-container" id="resultInformation"></div>
+                        </div><!--inputInfo-->
+
+                        
+                    </div>
+                </div>
+
+
+                <div class="col-lg-6 ">
+                    <div class="content p-3 rounded-3">
+                        <h3 class="mb-4 pt-3">الأندية المنضم إليها</h3>
+                         <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>نادي البرمجة</h5>
+                            <span class="h6 badge p-2 bg-success">عضو نشط</span>
+                        </div>
+                         <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4">
+                            <h5>النادي الثقافي</h5>
+                            <span class="h6 badge p-2 bg-success">عضو نشط</span>
+                        </div>
+                         <div class="item d-flex align-items-center justify-content-between px-3 pb-3 mb-4 border-0">
+                            <h5>النادي الرياضي</h5>
+                            <span class="h6 badge p-2 bg-success">عضو نشط</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section><!--profileContent-->
+
+<!-- Modal -->
+                <div class="modal fade modal-lg" id="createModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header align-items-center justify-content-between border-0">
+                        <h1 class="modal-title fs-4 " id="exampleModalLabel">تعديل المعلومات الشخصيه</h1>
+                        <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="form-floating mb-3 ">
+                                <input type="text" class="form-control" id="inputName" placeholder="انهار عبدالله" name="inputName">
+                                <label for="inputName" class="w-100"> الاسم</label>
+                            </div><!-- inputName-->
+
+                            <div class="form-floating mb-3 ">
+                                <input type="email" class="form-control" id="inputEmail" placeholder="انهار عبدالله" name="inputEmail" value="Enhar@gmail.com" disabled>
+                                <label for="inputEmail" class="w-100"> الاسم</label>
+                            </div><!-- inputEmail-->
+
+                            <div class="form-floating mb-3">
+                                <input type="number" class="form-control" id="inpurNumber" placeholder="05000000000" name="inpurNumber">
+                                <label for="inpurNumber" class="w-100">رقم الجوال</label>
+                            </div><!-- inpurNumber-->
+
+                            <div class="form-floating mb-3">
+                                <input type="text" class="form-control" id="inputSpecialization" placeholder="علوم الحاسب" name="inputSpecialization">
+                                <label for="inputSpecialization" class="w-100">التخصص</label>
+                            </div><!-- inputSpecialization-->
+
+                            <div class="form-floating mb-3">
+                                <input type="text" class="form-control" id="inputAverage" placeholder="3.75" name="inputAverage">
+                                <label for="inputAverage" class="w-100">المعدل</label>
+                            </div><!-- inputAverage-->
+
+                        </form><!--form-->
+                    </div>
+                    <div class="modal-footer flex-row-reverse">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">غلق</button>
+                        <button type="button" class="btn btn-navy" id="saveBtn">حفظ النشاط</button>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            <!--end model-->
+
+        <div class="top text-center"><i class="fas fa-arrow-up"></i></div>
+        <footer class="py-4">
+        <div class="content text-center text-white">
+            <p>© 2025 نظام الأندية الطلابية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer><!--footer-->
+
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/sweetalert2@11.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

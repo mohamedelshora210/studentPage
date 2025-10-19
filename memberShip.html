@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="نظام الأندية الطلابية">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/memberShip.css" />
+    <title>سجل العضويات - نظام الأندية الطلابية</title>
+  </head>
+  <body>
+      <div class="load align-items-center justify-content-center">
+            <div class="loader"></div>
+        </div>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+      <div class="container">
+        <a class="navbar-brand logo fw-bold" href="index.html">نظام الأندية الطلابية</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="index.html">الأندية الطلابية</a>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="activites.html">الأنشطة الطلابية</a>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link fw-bold" href="memberShip.html">سجل العضويات</a>
+            </li>
+          </ul>
+          <div class="button">
+            <a href="profile.html" data-bs-toggle="tooltip" data-bs-placement="bottom" title="الملف الشخصي"><i class="fas fa-user ms-3"></i></a>
+            <a  data-bs-toggle="tooltip" data-bs-placement="bottom" title="تسجيل الخروج"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+        <div class="top text-center"><i class="fas fa-arrow-up"></i></div>
+      <header
+        id="home"
+        class="d-flex align-items-center justify-content-center text-center"
+      >
+        <div
+          class="content d-flex align-items-center justify-content-center position-relative my-5 w-100"
+        >
+          <h1 class="fw-bold position-absolute">سجل العضويات</h1>
+          <h2 class="position-absolute">ع</h2>
+        </div>
+        <!--content-->
+      </header>
+      <!--header-->
+      
+      <section id="membership" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="content d-flex flex-column align-items-center justify-content-center p-5">
+                        <i class="fa-solid fa-chart-simple text-info mb-2"></i>
+                        <h2 class="mb-2">6</h2>
+                        <h4 class="mb-2">إجمالي الطلبات</h4>
+                    </div>
+                </div><!--card-->
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content d-flex flex-column align-items-center justify-content-center p-5">
+                        <i class="fas fa-check text-success mb-2"></i>
+                        <h2 class="mb-2">2</h2>
+                        <h4 class="mb-2">عضويات نشطة</h4>
+                    </div><!--card-->
+            </div><!--card-->
+
+              <div class="col-lg-3 col-md-6">
+                    <div class="content d-flex flex-column align-items-center justify-content-center p-5">
+                       <i class="fa-solid fa-hourglass-half text-warning mb-2"></i>
+                        <h2 class="mb-2">3</h2>
+                        <h4 class="mb-2">طلبات قيد المراجعة</h4>
+                    </div>
+                </div><!--card-->
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content d-flex flex-column align-items-center justify-content-center p-5">
+                        <i class="fas fa-xmark text-danger mb-2"></i>
+                        <h2 class="mb-2">1</h2>
+                        <h4 class="mb-2">طلبات مرفوضه </h4>
+                    </div>
+                </div><!--card-->
+        </div>
+      </section><!--membership-->
+
+        <section id="memberShipContent" class=" my-3 py-5 ">
+            <div class="container">
+                <div class="content-header d-flex align-items-center justify-content-between">
+                    <h4 class="fw-bold fs-3">الطلبات المقدمة</h4>
+                </div>
+                <table class="w-100 mt-5 ">
+                    <thead >
+                        <tr class="bg-light ">
+                            <th>رقم الطلب</th>
+                            <th>النادي</th>
+                            <th>تاريخ التقديم</th>
+                            <th>الحالة</th>
+                            <th>ملاحظات</th>
+   
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th>1</th>
+                        <td>نادي التكنولوجيا</td>
+                        <td>2025-10-01</td>
+                        <td><span class="badge bg-info p-2">قيد المراجعة</span></td> 
+                        <td>في انتظار موافقة المشرف </td>
+                     </tr>
+
+                     <tr>
+                        <th>2</th>
+                        <td>النادي الرياضي </td>
+                        <td>2025-10-01</td>
+                        <td><span class="badge bg-success p-2">مقبول</span></td> 
+                        <td>تم القبول والانضمام</td>
+                     </tr>
+                      <tr>
+                        <th>3</th>
+                        <td>نادي التطوع</td>
+                        <td>2025-10-01</td>
+                        <td><span class="badge bg-success p-2">مقبول</span></td> 
+                        <td>تم القبول والانضمام</td>
+                     </tr>
+                      <tr>
+                        <th>4</th>
+                        <td>النادي الثقافي </td>
+                        <td>2025-10-01</td>
+                        <td><span class="badge bg-danger p-2">مرفوض</span></td> 
+                        <td>لم تتوفر الشروط</td>
+                     </tr>
+                    
+                    </tbody>
+                </table><!--table-->
+            </div>
+        </section><!--memberShipContent-->
+
+        <section id="memberShipAccept" class="  py-5">
+            <div class="container">
+                <div class="content-header d-flex align-items-center justify-content-between">
+                    <h4 class="fw-bold fs-3">العضويات النشطة</h4>
+                </div>
+                <table class="w-100 mt-5 ">
+                    <thead >
+                        <tr class="">
+                            <th>النادي</th>
+                            <th>تاريخ الانضمام</th>
+                            <th> المشرف</th>
+                            <th> الأنشطة المشارك بها</th>
+                            <th>الحالة</th>
+   
+                        </tr>
+                    </thead>
+                    <tbody class="">
+                    <tr>
+                        <td>نادي التكنولوجيا</td>
+                        <td>2025-10-13</td>
+                        <td>د. ساره محمد</td>
+                        <td>12 نشاط</td>
+                        <td><span class="badge bg-success p-2">نشط</span></td> 
+                     </tr>
+                     <tr>
+                        <td>نادي التطوع</td>
+                        <td>2025-10-13</td>
+                        <td>د. ساره محمد</td>
+                        <td>5 نشاط</td>
+                        <td><span class="badge bg-success p-2">نشط</span></td> 
+                     </tr>
+                    
+                    </tbody>
+                </table><!--table-->
+            </div>
+        </section><!--memberShipContent-->
+
+                <section id="memberShipAccept" class="  py-5">
+            <div class="container">
+                <div class="content-header d-flex align-items-center justify-content-between">
+                    <h4 class="fw-bold fs-3">العضويات المرفوضه</h4>
+                </div>
+                <table class="w-100 mt-5 ">
+                    <thead >
+                        <tr class="">
+                            <th>النادي</th>
+                            <th>تاريخ الانضمام</th>
+                            <th> المشرف</th>
+                            <th> سبب الرفض</th>
+                            <th>الحالة</th>
+   
+                        </tr>
+                    </thead>
+                    <tbody class="">
+                     <tr>
+                        <td>نادي التكنولوجيا</td>
+                        <td>2025-10-13</td>
+                        <td>د. ساره محمد</td>
+                        <td>غير مؤهل لهذا النادي</td>
+                        <td><span class="badge bg-danger p-2">مرفوض</span></td> 
+                     </tr>
+                     <tr>
+                        <td>نادي التكنولوجيا</td>
+                        <td>2025-10-13</td>
+                        <td>د. ساره محمد</td>
+                        <td>غير مؤهل لهذا النادي</td>
+                        <td><span class="badge bg-danger p-2">مرفوض</span></td> 
+                     </tr>
+                    
+                    </tbody>
+                </table><!--table-->
+            </div>
+        </section><!--memberShipContent-->
+
+    </main>
+    <div class="top text-center"><i class="fas fa-arrow-up"></i></div>
+        <footer class="py-4">
+        <div class="content text-center text-white">
+            <p>© 2025 نظام الأندية الطلابية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer><!--footer-->
+
+    <!--script-->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/sweetalert2@11.js"></script>
+    <script src="js/memberShib.js"></script>
+  </body>
+</html>
